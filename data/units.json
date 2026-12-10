@@ -67,18 +67,18 @@
   "name": "유압식 현가장치 정비",
   "course": "자동차정비산업기사",
   "hours": 30,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "1506030308_23v4.json",
+  "count": 41,
+  "status": "검수 전 초안"
  },
  {
   "code": "1506030309_23v4",
   "name": "전자제어 현가장치 정비",
   "course": "자동차정비산업기사",
   "hours": 30,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "1506030309_23v4.json",
+  "count": 42,
+  "status": "검수 전 초안"
  },
  {
   "code": "1506030326_23v4",
