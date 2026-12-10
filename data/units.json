@@ -1,0 +1,101 @@
+[
+ {
+  "code": "1506030103_20v4",
+  "name": "자동차 냉·난방장치 정비",
+  "course": "자동차정비산업기사",
+  "hours": 30,
+  "file": "1506030103_20v4.json",
+  "count": 44,
+  "status": "검수 전 초안"
+ },
+ {
+  "code": "1506030105_20v4",
+  "name": "자동차 편의장치 정비",
+  "course": "자동차정비산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "1506030108_20v4",
+  "name": "자동차 네트워크통신장치 정비",
+  "course": "자동차정비산업기사",
+  "hours": 30,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "1506030208_17v3",
+  "name": "가솔린 전자제어장치 정비",
+  "course": "자동차정비산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "1506030210_18v4",
+  "name": "디젤 전자제어장치정비",
+  "course": "자동차정비산업기사",
+  "hours": 30,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "1506030212_17v3",
+  "name": "배출가스장치 정비",
+  "course": "자동차정비산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "1506030303_23v4",
+  "name": "자동변속기 정비",
+  "course": "자동차정비산업기사",
+  "hours": 45,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "1506030308_23v4",
+  "name": "유압식 현가장치 정비",
+  "course": "자동차정비산업기사",
+  "hours": 30,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "1506030309_23v4",
+  "name": "전자제어 현가장치 정비",
+  "course": "자동차정비산업기사",
+  "hours": 30,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "1506030326_23v4",
+  "name": "조향장치 정비",
+  "course": "자동차정비산업기사",
+  "hours": 30,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ },
+ {
+  "code": "1506030327_23v4",
+  "name": "제동장치 정비",
+  "course": "자동차정비산업기사",
+  "hours": 30,
+  "file": null,
+  "count": 0,
+  "status": "준비 중"
+ }
+]
