@@ -49,9 +49,9 @@
   "name": "배출가스장치 정비",
   "course": "자동차정비산업기사",
   "hours": 45,
-  "file": null,
-  "count": 0,
-  "status": "준비 중"
+  "file": "1506030212_17v3.json",
+  "count": 42,
+  "status": "검수 전 초안"
  },
  {
   "code": "1506030303_23v4",
